@@ -77,6 +77,14 @@ Maßstab, zusätzlich auf einem Gerät mit älterer Kamera-HAL gegenprüfen. Die
 Oberfläche muss ohne Blick auf das Display bedienbar bleiben; das Gerät dient
 nur als Testträger.
 
+## Öffentliches Repository
+
+Dieses Repository ist öffentlich. Commits dürfen keine privaten Angaben
+enthalten: keine Server- und Heimserveradressen, keine Pfade aus dem eigenen
+Dateisystem, keine Geräte-UDIDs, keine Zugangsdaten, keine Namen nicht
+veröffentlichter Projekte. Die Commit-Adresse ist die einzige persönliche
+Angabe, die bewusst drinbleibt.
+
 ## Doku-Pflicht
 
 `README.md`, `AGENTS.md` und `TASKS.md` bleiben im Gleichstand mit dem Code.
