@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ShutterPilot App Icon (eckiger Template-Rahmen)
+  Basiert auf der eigenen Icon-Vorlage dieses Projekts: Frame 18/476 mit
+  Radius 92 und innerer Verlauf #2a3f5f -> #1a2330.
+
+  Motiv: Kamera als Umriss mit Prismenhöcker und Objektiv. Der Höcker macht die
+  Silhouette auch bei 20 px als Kamera lesbar, das Objektiv bleibt ein klarer
+  Kreis. Kein Sucherbild, keine Wasserwaage: das Motiv zeigt nur das Gerät,
+  dessen Auslösung die App übernimmt.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+
+  <defs>
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   style="stop-color:#2a3f5f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2330;stop-opacity:1" />
+    </radialGradient>
+    <clipPath id="innerFrame">
+      <rect x="30" y="30" width="452" height="452" rx="80" ry="80"/>
+    </clipPath>
+  </defs>
+
+  <!-- FRAME (unveraendert aus dem Template) -->
+  <rect x="18" y="18" width="476" height="476" rx="92" ry="92" fill="#ffffff" stroke="none"/>
+  <rect x="30" y="30" width="452" height="452" rx="80" ry="80" fill="url(#bgGradient)" stroke="none"/>
+
+  <g clip-path="url(#innerFrame)">
+  <!-- ═══ CONTENT ═══ -->
+
+  <!-- PRISMENHOECKER: SLR-Silhouette mittig ueber dem Objektiv -->
+  <path d="M 206 164 L 232 120 L 280 120 L 306 164"
+        fill="none" stroke="#e2ebfc" stroke-width="34"
+        stroke-linecap="round" stroke-linejoin="round" opacity="0.90"/>
+
+  <!-- GEHAEUSE als Umriss -->
+  <rect x="82" y="164" width="348" height="226" rx="58" ry="58"
+        fill="none" stroke="#e2ebfc" stroke-width="34" opacity="0.90"/>
+
+  <!-- BLITZ, kleiner Punkt oben links im Gehaeuse -->
+  <circle cx="136" cy="210" r="13" fill="#e2ebfc" opacity="0.55"/>
+
+  <!-- OBJEKTIV -->
+  <circle cx="262" cy="280" r="70" fill="none"
+          stroke="#e2ebfc" stroke-width="30" opacity="0.97"/>
+
+  <!-- GLANZ: kurzer Bogen innen oben links, gibt dem Objektiv Glas -->
+  <path d="M 224 252 A 52 52 0 0 1 262 230"
+        fill="none" stroke="#e2ebfc" stroke-width="16"
+        stroke-linecap="round" opacity="0.55"/>
+
+  <!-- ═══ /CONTENT ═══ -->
+  </g>
+</svg>

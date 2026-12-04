@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShutterPilot</string>
+
+    <string name="status_disconnected">No camera connected.</string>
+    <string name="status_connecting">Connecting the camera.</string>
+    <string name="status_ready">Camera ready: %1$s</string>
+    <string name="status_capturing">Shutter release in progress.</string>
+    <string name="status_failed">Camera error: %1$s</string>
+
+    <string name="failure_not_found">no camera found</string>
+    <string name="failure_busy">camera is busy</string>
+    <string name="failure_timeout">camera does not respond</string>
+    <string name="failure_unsupported">camera model is not supported</string>
+    <string name="failure_unknown">unknown error</string>
+
+    <string name="capture_success">Photo taken: %1$s</string>
+    <string name="capture_failed">Shutter release failed: %1$s</string>
+
+    <string name="action_capture">Release shutter</string>
+    <string name="action_connect">Connect camera</string>
+    <string name="action_disconnect">Disconnect</string>
+
+    <string name="preview_none">No camera image, placeholder visible</string>
+    <string name="preview_active">Camera image, updating continuously</string>
+
+    <string name="home_mock_hint">Development state: the camera is not connected yet. The app drives a mock camera so shutter release and announcements can already be tested.</string>
+</resources>

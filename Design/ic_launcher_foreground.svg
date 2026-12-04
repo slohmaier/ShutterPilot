@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ShutterPilot adaptive launcher foreground (108dp, transparent).
+
+  Identisches Motiv wie Design/app-icon.svg, aber ohne Rahmen und innerhalb der
+  sicheren Zone: das Motiv belegt rund zwei Drittel der Fläche, der Rest bleibt
+  frei, damit Kreis-, Squircle- und Tropfenmasken nichts abschneiden.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+
+  <g transform="translate(256 256) scale(0.887) translate(-255.5 -254.5)">
+
+    <!-- PRISMENHOECKER -->
+    <path d="M 206 164 L 232 120 L 280 120 L 306 164"
+          fill="none" stroke="#e2ebfc" stroke-width="34"
+          stroke-linecap="round" stroke-linejoin="round" opacity="0.90"/>
+
+    <!-- GEHAEUSE -->
+    <rect x="82" y="164" width="348" height="226" rx="58" ry="58"
+          fill="none" stroke="#e2ebfc" stroke-width="34" opacity="0.90"/>
+
+    <!-- BLITZ -->
+    <circle cx="136" cy="210" r="13" fill="#e2ebfc" opacity="0.55"/>
+
+    <!-- OBJEKTIV -->
+    <circle cx="262" cy="280" r="70" fill="none"
+            stroke="#e2ebfc" stroke-width="30" opacity="0.97"/>
+
+    <!-- GLANZ -->
+    <path d="M 224 252 A 52 52 0 0 1 262 230"
+          fill="none" stroke="#e2ebfc" stroke-width="16"
+          stroke-linecap="round" opacity="0.55"/>
+
+  </g>
+</svg>

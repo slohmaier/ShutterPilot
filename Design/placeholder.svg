@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Ersatzbild für den Vorschaubereich, solange keine Kamera verbunden ist.
+
+  Gleiche Geometrie wie Design/app-icon.svg, aber ohne weißen Außenrahmen:
+  dunkle Fläche mit dem Verlauf und dem Kamera-Motiv. So bleibt das Bild in
+  hellem wie dunklem Theme lesbar, ohne dass die Oberfläche die Farben mischen
+  muss.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+
+  <defs>
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   style="stop-color:#2a3f5f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2330;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" rx="56" ry="56" fill="url(#bgGradient)"/>
+
+  <!-- PRISMENHOECKER -->
+  <path d="M 206 164 L 232 120 L 280 120 L 306 164"
+        fill="none" stroke="#e2ebfc" stroke-width="34"
+        stroke-linecap="round" stroke-linejoin="round" opacity="0.90"/>
+
+  <!-- GEHAEUSE -->
+  <rect x="82" y="164" width="348" height="226" rx="58" ry="58"
+        fill="none" stroke="#e2ebfc" stroke-width="34" opacity="0.90"/>
+
+  <!-- BLITZ -->
+  <circle cx="136" cy="210" r="13" fill="#e2ebfc" opacity="0.55"/>
+
+  <!-- OBJEKTIV -->
+  <circle cx="262" cy="280" r="70" fill="none"
+          stroke="#e2ebfc" stroke-width="30" opacity="0.97"/>
+
+  <!-- GLANZ -->
+  <path d="M 224 252 A 52 52 0 0 1 262 230"
+        fill="none" stroke="#e2ebfc" stroke-width="16"
+        stroke-linecap="round" opacity="0.55"/>
+
+</svg>

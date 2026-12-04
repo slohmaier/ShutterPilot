@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hintergrund des adaptiven Icons, entspricht dem äußeren Verlauf des App-Icons. -->
+    <color name="ic_launcher_background">#1A2330</color>
+    <color name="window_background">#FBFBFE</color>
+</resources>

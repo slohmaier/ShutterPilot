@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShutterPilot</string>
+
+    <string name="status_disconnected">Keine Kamera verbunden.</string>
+    <string name="status_connecting">Kamera wird verbunden.</string>
+    <string name="status_ready">Kamera bereit: %1$s</string>
+    <string name="status_capturing">Auslösen läuft.</string>
+    <string name="status_failed">Kamerafehler: %1$s</string>
+
+    <string name="failure_not_found">keine Kamera gefunden</string>
+    <string name="failure_busy">Kamera ist belegt</string>
+    <string name="failure_timeout">Kamera antwortet nicht</string>
+    <string name="failure_unsupported">Kameramodell wird nicht unterstützt</string>
+    <string name="failure_unknown">unbekannter Fehler</string>
+
+    <string name="capture_success">Foto aufgenommen: %1$s</string>
+    <string name="capture_failed">Auslösen fehlgeschlagen: %1$s</string>
+
+    <string name="action_capture">Auslösen</string>
+    <string name="action_connect">Kamera verbinden</string>
+    <string name="action_disconnect">Verbindung trennen</string>
+
+    <string name="preview_none">Kein Kamerabild, Ersatzbild sichtbar</string>
+    <string name="preview_active">Kamerabild, wird laufend aktualisiert</string>
+
+    <string name="home_mock_hint">Entwicklungsstand: Die Kamera ist noch nicht angebunden. Die App steuert eine Mock-Kamera, damit Auslösen und Ansagen schon jetzt geprüft werden können.</string>
+</resources>
